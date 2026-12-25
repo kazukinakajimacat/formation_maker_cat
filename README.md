@@ -1,13 +1,19 @@
-# Formation Maker
+<h1 align="center">
+  <a href="https://kazukinakajimacat.github.io/formation_maker_cat/"><img src="assets/logo.svg" alt="Formation Maker" width="720"></a>
+</h1>
 
 サッカーのスターティングメンバー表とフォーメーションを直感的に作れるWebアプリです。
+
+**アプリを開く → https://kazukinakajimacat.github.io/formation_maker_cat/**
+
+インストールも登録も不要です。スマホでも PC でも、ブラウザだけで使えます。
 
 ---
 
 ## できること
 
 ### 編成作成
-- 8種類のフォーメーションプリセット（4-4-2 / 4-3-3 / 4-2-3-1 / 3-4-3 / 3-5-2 / 5-3-2 / 4-5-1 ほか）
+- 7種類のフォーメーションプリセット（4-4-2 / 4-3-3 / 4-2-3-1 / 3-4-3 / 3-5-2 / 5-3-2 / 4-5-1）
 - 選手をドラッグで自由に再配置
 - 控え選手のベンチ表示（1〜12人まで増減可能）
 - 先発⇔ベンチを跨いだ選手の入れ替え

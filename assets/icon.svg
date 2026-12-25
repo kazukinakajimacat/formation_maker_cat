@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Formation Maker">
+  <rect width="512" height="512" rx="112" fill="#203F34"/>
+  <g fill="none" stroke="#E8E2D0" stroke-opacity=".14" stroke-width="6"><path d="M0 256H512"/><circle cx="256" cy="256" r="176"/></g>
+  <g>
+    <path d="M344 128H168V384M168 256H296" fill="none" stroke="#F1ECDD" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#F1ECDD"><circle cx="168" cy="128" r="42"/><circle cx="168" cy="256" r="42"/><circle cx="296" cy="256" r="42"/><circle cx="168" cy="384" r="42"/></g>
+    <circle cx="344" cy="128" r="42" fill="#F28C28"/>
+  </g>
+</svg>
