@@ -36,6 +36,18 @@
 
 ---
 
+## 使っている部品
+
+アプリの部品は、外部から読み込まずに `lib/` に置いています（配布元が書き換えられても影響を受けないようにするため）。
+
+| ファイル | 中身 | ライセンス |
+|---|---|---|
+| `lib/preact.umd.js`・`lib/hooks.umd.js` | [Preact](https://preactjs.com/) 10.29.8 | MIT |
+| `lib/htm.umd.js` | [htm](https://github.com/developit/htm) 3.1.1 | Apache-2.0 |
+| `lib/base.css` | [Tailwind CSS](https://tailwindcss.com/) 3.4.17 から使う分だけを書き出したもの | MIT |
+
+---
+
 ## 注意事項
 
 ユーザーが入力した選手名・チーム名等の情報は、SNS等で公開する際にご自身の責任で利用してください。肖像権・パブリシティ権等にご注意ください。
