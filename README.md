@@ -1,10 +1,16 @@
-<h1 align="center">
-  <a href="https://kazukinakajimacat.github.io/formation_maker_cat/"><img src="assets/logo.svg" alt="Formation Maker" width="720"></a>
-</h1>
+<p align="center">
+  <img src="assets/logo.svg" alt="Formation Maker" width="560">
+</p>
+
+<p align="center">
+  <a href="https://kazukinakajimacat.github.io/formation_maker_cat/"><b>▶ アプリを開く</b></a>
+</p>
+
+# Formation Maker
 
 サッカーのスターティングメンバー表とフォーメーションを直感的に作れるWebアプリです。
 
-**アプリを開く → https://kazukinakajimacat.github.io/formation_maker_cat/**
+**公開ページ：** https://kazukinakajimacat.github.io/formation_maker_cat/
 
 インストールも登録も不要です。スマホでも PC でも、ブラウザだけで使えます。
 
